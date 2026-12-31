@@ -40,7 +40,7 @@ describe("resolveNodeImport(root, spec) with top-level node_modules", () => {
     assert.deepStrictEqual(await resolveNodeImport(testRoot, "mime/lite"), "/_node/mime@4.0.6/lite.js");
   });
   it("allows non-javascript entry points", async () => {
-    assert.deepStrictEqual(await resolveNodeImport(testRoot, "glob/package.json"), "/_node/glob@10.4.5/package.json");
+    assert.deepStrictEqual(await resolveNodeImport(testRoot, "glob/package.json"), "/_node/glob@14.0.6/package.json");
   });
   it("does not allow version ranges", async () => {
     await assert.rejects(() => resolveNodeImport(testRoot, "mime@4"), /Cannot find module/);
